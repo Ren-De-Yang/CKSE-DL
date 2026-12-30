@@ -1,0 +1,9 @@
+# CKSE、ODXT、CKSE_DL 共用（Python 3.10 以上）
+coincurve>=18
+pycryptodome>=3.15
+
+# 只有 CKSE_DL_GUI 需要
+pywebview>=5
+
+# 選用：experiments/bench.py 畫圖
+# matplotlib

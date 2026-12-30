@@ -1,0 +1,148 @@
+.history {
+  min-height: 100%;
+  padding: 8px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  .empty {
+    margin: auto 0;
+    padding-bottom: 40px;
+    text-align: center;
+
+    h2 {
+      margin: 0;
+      font-size: 1.6em;
+      font-weight: 500;
+      color: #4d4d4d;
+    }
+
+    p {
+      margin: 4px 0 20px 0;
+      font-size: 0.85em;
+      color: #9a9a9a;
+    }
+
+    .examples {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .example {
+      padding: 8px 14px;
+      border: 1px solid #ececec;
+      border-radius: 14px;
+      background-color: #fff;
+      font: inherit;
+      font-size: 0.85em;
+      color: #6d6d6d;
+      display: flex;
+      gap: 8px;
+      cursor: pointer;
+      transition: background-color 0.25s;
+
+      &:hover {
+        background-color: #f7f7f7;
+      }
+
+      .doc {
+        color: #9a9a9a;
+      }
+    }
+  }
+
+  .op {
+    font-weight: 600;
+  }
+
+  .add .op {
+    color: #2e9e8f;
+  }
+
+  .delete .op {
+    color: #d9665b;
+  }
+
+  .search .op {
+    color: #3d7bd9;
+  }
+
+  .item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    animation: rise 0.3s ease-out;
+  }
+
+  .request {
+    align-self: flex-end;
+    max-width: 88%;
+    padding: 8px 14px;
+    border-radius: 18px 18px 4px 18px;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+
+    .keyword {
+      padding: 0 9px;
+      border-radius: 10px;
+      background-color: #fff;
+    }
+
+    .target {
+      color: #7d7d7d;
+    }
+  }
+
+  .reply {
+    align-self: flex-start;
+    max-width: 88%;
+    padding: 0 2px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: #4d4d4d;
+
+    .docs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .doc {
+      padding: 6px 12px;
+      border: 1px solid #ececec;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+
+      .icon {
+        width: 10px;
+        height: 12px;
+        border: 1.5px solid #3d7bd9;
+        border-radius: 2px;
+      }
+    }
+
+    .none {
+      color: #9a9a9a;
+    }
+
+    .ms {
+      font-size: 0.75em;
+      color: #c4c4c4;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+}

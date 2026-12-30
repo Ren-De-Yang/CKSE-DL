@@ -1,0 +1,36 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.systemlog-container {
+  width: 100%;
+  position: absolute;
+  top: 56px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.header-container {
+  flex-shrink: 0;
+}
+
+main {
+  height: 100%;
+  min-height: 0;
+  padding: 0 16px 16px 16px;
+  display: grid;
+  grid-template-columns: 3fr 1.15fr;
+  gap: 12px;
+
+  .storage-container,
+  .activity-container {
+    min-height: 0;
+  }
+}

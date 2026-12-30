@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+keys.bin
+node_modules/
+
+# 編輯器與工具自動產生的資料夾
+.github/modernize/
+.vscode/

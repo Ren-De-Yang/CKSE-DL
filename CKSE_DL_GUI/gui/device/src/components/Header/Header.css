@@ -1,0 +1,13 @@
+.header {
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  .logo {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #7d7d7d;
+  }
+}

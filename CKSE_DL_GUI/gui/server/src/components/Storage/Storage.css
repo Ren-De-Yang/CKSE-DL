@@ -1,0 +1,101 @@
+.storage {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+
+  .table {
+    --accent: #7d7d7d;
+    min-height: 0;
+    padding: 14px 12px 12px 12px;
+    border-radius: 18px;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+
+    &.T {
+      --accent: #2e9e8f;
+    }
+
+    &.X {
+      --accent: #3d7bd9;
+    }
+
+    &.D {
+      --accent: #8a6bd1;
+    }
+
+    .title {
+      padding: 0 4px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+
+      h3 {
+        margin: 0;
+        font-size: 0.95em;
+        font-weight: 500;
+        color: #4d4d4d;
+      }
+
+      .count {
+        font-size: 1.6em;
+        font-weight: 600;
+        color: var(--accent);
+        font-variant-numeric: tabular-nums;
+      }
+    }
+
+    .note {
+      margin: 0 0 10px 0;
+      padding: 0 4px;
+      font-size: 0.75em;
+      color: #9a9a9a;
+    }
+
+    .rows {
+      min-height: 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      .empty {
+        margin: 24px 0;
+        text-align: center;
+        font-size: 0.8em;
+        color: #c4c4c4;
+      }
+
+      .row {
+        flex-shrink: 0;
+        padding: 5px 10px;
+        border-left: 3px solid transparent;
+        border-radius: 8px;
+        background-color: #fff;
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 0.72em;
+        color: #6d6d6d;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        animation: arrive 1.2s ease-out;
+      }
+    }
+  }
+}
+
+@keyframes arrive {
+  from {
+    border-left-color: var(--accent);
+    transform: translateY(-4px);
+    opacity: 0;
+  }
+  20% {
+    transform: none;
+    opacity: 1;
+  }
+  to {
+    border-left-color: transparent;
+  }
+}
